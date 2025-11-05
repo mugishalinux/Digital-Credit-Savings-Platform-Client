@@ -1,0 +1,38 @@
+.otp-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #92b593, #1e5631);
+
+  .otp-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px;
+    width: 450px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+
+    h2 {
+      color: #1e5631;
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    p {
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer-links {
+      margin-top: 20px;
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+.table {
+  .cellWrapper {
+    display: flex;
+    align-items: center;
+
+    .image {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      margin-right: 10px;
+      object-fit: cover;
+    }
+  }
+
+  .tableCell {
+    font-size: 14px !important;
+  }
+
+  .type {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+
+    &.CREDIT {
+      color: rgb(28, 174, 79);
+      background-color: rgba(28, 174, 79, 0.1);
+    }
+
+    &.DEBIT {
+      color: #ff5722;
+      background-color: rgba(255, 87, 34, 0.1);
+    }
+  }
+
+  .status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+
+    &.SUCCESS {
+      color: rgb(28, 174, 79);
+      background-color: rgba(28, 174, 79, 0.15);
+    }
+
+    &.PENDING {
+      color: #ff9800;
+      background-color: rgba(255, 152, 0, 0.15);
+    }
+
+    &.FAILED {
+      color: #f44336;
+      background-color: rgba(244, 67, 54, 0.15);
+    }
+  }
+}

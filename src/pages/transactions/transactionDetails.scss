@@ -1,0 +1,69 @@
+.transactionDetails {
+  display: flex;
+  width: 100%;
+
+  .transactionDetailsContainer {
+    flex: 6;
+    background-color: #f5f5f5;
+
+    .content {
+      padding: 20px;
+
+      .header-card {
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .info-card {
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        height: 100%;
+
+        .info-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 12px 0;
+          border-bottom: 1px solid #f0f0f0;
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          .label {
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+          }
+
+          .value {
+            font-size: 14px;
+            color: #333;
+            font-weight: 600;
+          }
+        }
+
+        .account-box {
+          padding: 16px;
+          border-radius: 8px;
+          background-color: #f9f9f9;
+
+          &.from-account {
+            border-left: 4px solid #f44336;
+          }
+
+          &.to-account {
+            border-left: 4px solid rgb(28, 174, 79);
+          }
+        }
+
+        .detail-box {
+          text-align: center;
+          padding: 16px;
+          border-radius: 8px;
+          background-color: #f9f9f9;
+        }
+      }
+    }
+  }
+}
